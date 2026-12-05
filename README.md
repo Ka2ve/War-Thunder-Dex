@@ -6,7 +6,7 @@ If it is the user's second farming offense they will be permanently blacklisted.
 
  **2 • Trading**
 * Cross Dex trading
-Example: Trading War Thunder Dex cards with AviationDex cards or even real money, virtual game items or anything else is **prohibited**, **War Thunder Dex cards for War Thunder Dex cards nothing else.**
+Example: Trading War Thunder Dex cards with AviationDex cards or even real money, virtual game items or anything else is **prohibited** and can get get you anywhere from a timed to a permanent blacklist, **War Thunder Dex cards for War Thunder Dex cards nothing else.**
 
 * Scamming and values
 You should always follow [Values](https://discord.com/channels/1434865918642487308/1434865919565365338) when trading and to always keep in mind that trades may be a scam even if values are followed due to availability like for example buying a very old rare vehicle.
